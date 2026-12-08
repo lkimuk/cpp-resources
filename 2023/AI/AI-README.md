@@ -11,7 +11,7 @@
 - Text to Image
 	- [DALL·E 2](https://openai.com/product/dall-e-2)
 	- [Midjourney](www.midjourney.com)
-	- [Stable Diffusion](https://stablediffusionweb.com/)
+	- [Stable Diffusion](https://yeri.ai/)
 	- [Craiyon](https://www.craiyon.com/)
 	- [Jasper](https://www.jasper.ai/)
 	- [GauGan2](http://gaugan.org/gaugan2/)
